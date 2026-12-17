@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Aircraft Digital Twin</title>
+  <defs>
+    <linearGradient id="wing" x2=".7" y2="1">
+      <stop stop-color="#fff9e7"/>
+      <stop offset="1" stop-color="#ffa15b"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="63" height="63" rx="14" fill="#0b1325" stroke="#38435b"/>
+  <path d="M7 48Q18 47 33 35M13 54Q30 46 36 38" fill="none" stroke="#ffad74" stroke-linecap="round" stroke-width="1.6" stroke-dasharray="3 4"/>
+  <path d="M7 39A31 31 0 0 0 42 10M25 57A31 31 0 0 0 56 24" fill="none" stroke="#ffc68a" stroke-opacity=".34" stroke-width="1.5"/>
+  <path d="M27 32 12 25 16 22 35 24 45 14C51 9 55 12 50 19L40 29 42 48 39 52 32 37 24 43 24 50 21 52 18 46 12 43 14 40 21 40Z" fill="url(#wing)" stroke-linejoin="round"/>
+  <path d="M21 9Q21 14 26 14Q21 14 21 19Q21 14 16 14Q21 14 21 9" fill="#fff4e1"/>
+</svg>

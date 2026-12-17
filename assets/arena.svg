@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Agent Arena</title>
+  <defs>
+    <linearGradient id="rim" x2=".5" y2="1">
+      <stop stop-color="#ede5ff"/>
+      <stop offset="1" stop-color="#9277ff"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="63" height="63" rx="14" fill="#0b1325" stroke="#38435b"/>
+  <circle cx="32" cy="32" r="21" fill="#221e43" stroke="url(#rim)" stroke-width="2.4"/>
+  <circle cx="32" cy="32" r="16.6" fill="none" stroke="#a696ff" stroke-opacity=".5" stroke-width="1.4"/>
+  <path d="m23 27 9 14 9-14Z" stroke="#c8b8ff" stroke-width="1.7" fill="none"/>
+  <circle cx="23" cy="27" r="5.6" fill="#71dcff"/>
+  <circle cx="41" cy="27" r="5.6" fill="#ffb983"/>
+  <circle cx="32" cy="41" r="5.1" fill="#ca99ff"/>
+  <path d="M21 25h.1M39 25h.1M30.5 39h.1" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
